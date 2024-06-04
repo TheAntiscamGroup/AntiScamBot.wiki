@@ -5,7 +5,7 @@ Certain commands have access restrictions consisting of any, or all of the follo
 Commands listed here are grouped by access via execution location.
 
 ## Administrative
-> These commands can be accessed via `/scamguard` and are only available only on the primary command and control server
+> These commands are only available only on the primary command and control server
 
 ### `info`
 |     |     |
