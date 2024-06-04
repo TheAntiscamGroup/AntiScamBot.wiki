@@ -1,5 +1,3 @@
-#  ScamGuard Command Documentation
-
 Certain commands have access restrictions consisting of any, or all of the following: cooldown, execution location, role, permission; these are detailed inside each command.
 
 Commands listed here are grouped by access via execution location.
