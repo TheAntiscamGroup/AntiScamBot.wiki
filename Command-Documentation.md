@@ -130,23 +130,16 @@ Commands listed here are grouped by access via execution location.
 | --- | --- |
 | userid | discord userid to check |
 
-### `report userid`
+### `report user`
 |     |     |
 | --- | --- | 
-| Description | Report a userid |
+| Description | Report a userid or an @mention user |
 | Cooldown | once every 5 seconds |
 | Permissions | can ban members |
 
 | Arguments | Type |
 | --- | --- |
-| userid | discord userid to report |
-
-### `reportuser user`
-|     |     |
-| --- | --- | 
-| Description | Report a user by @user mention |
-| Cooldown | once every 5 seconds |
-| Permissions | can ban members |
+| user | discord userid or an @mention user to report |
 
 | Arguments | Type |
 | --- | --- |
